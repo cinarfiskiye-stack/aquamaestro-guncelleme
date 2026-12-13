@@ -1,0 +1,8 @@
+{
+  "surum": "1.0.167",
+  "tarih": "2026-12-13",
+  "notlar": "• HATA DÜZELTMESİ — SU PERDESİNDE VİDEO İKİ YERDEYDİ (kullanıcı, Mısır projesi: \"simülasyonda da hata var onu da düzelt\"): iki motorlu projeksiyon su perdesinde video her motor için ayrı çiziliyor, ikincisi B motorunun simgesinin yerinde ve yönünde duruyordu. Artık tek perde, suyun yerinde. Video oynarken perdenin suyu soluk çizilir (renkli damlacıklar videoyla toplanıp beyaza patlıyordu). Su perdesi adı İngilizce \"water curtain / water screen\" olunca da tanınır.",
+  "boyut": 1688603,
+  "sha256": "c62369ae296615bcdf750f0ab380241db1bfd2b587f48f7b8da5df70e8b48ec8",
+  "imza": "tU/Oqqo22mlfXK78DSA8lSRWLmd/M+NYSlPl9G/6zF1lQB3W9+Ta53kzJ724vImQza43SiVUMFdsTiFD/4l8Aw=="
+}
